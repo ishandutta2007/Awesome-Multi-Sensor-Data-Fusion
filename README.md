@@ -2,6 +2,8 @@
 
 ![Awesome Multi-Sensor Data Fusion Banner](./assets/banner.svg)
 
+<a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a><a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a><a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+
 ## Top Multi-Sensor Data Fusion Ecosystem 🚀
 
 **Curated List of SaaS Products & Open-Source GitHub Projects**  
@@ -93,6 +95,26 @@ The **multi-sensor data fusion market** is estimated at **$8.2B–$12B globally 
 4. Submit PR with a short explanation.
 
 Star the repo if you find it useful! ⭐
+
+---
+
+## Star History 📈
+
+[![Star History Chart](https://star-history.dera.page/svg?repos=ishandutta2007/Awesome-Multi-Sensor-Data-Fusion&type=date&legend=top-left)](https://star-history.dera.page/#ishandutta2007/Awesome-Multi-Sensor-Data-Fusion&type=date&legend=top-left)
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Multi-Sensor-Data-Fusion&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Multi-Sensor-Data-Fusion&type=date&legend=top-left)
+
+---
+
+## Support ☕
+
+If you find this curated list helpful, please consider:
+
+- ⭐ **Starring** this repository
+- 🍴 **Forking** and contributing improvements
+- 📢 **Sharing** with your network
+- ☕ **Buying a coffee** via [GitHub Sponsors](https://github.com/sponsors/ishandutta2007)
+
+Your support helps keep this resource updated and maintained for the robotics, perception, and autonomy community. Thank you! 🙏
 
 ---
 
