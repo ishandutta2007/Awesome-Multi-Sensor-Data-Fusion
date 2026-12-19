@@ -53,9 +53,9 @@ The **multi-sensor data fusion market** is estimated at **$8.2B–$12B globally 
 
 ## Open-Source GitHub Projects 🌟
 
-*Sorted by GitHub stars (descending). Each badge links to the repo's stargazers page.*
+*Sorted by GitHub_Stars (descending). Each badge links to the repo's stargazers page.*
 
-| Stars | Project | Description | Language | License |
+| GitHub_Stars | Project | Description | Language | License |
 |-------|---------|-------------|----------|---------|
 | [![ApolloAuto/apollo stars](https://img.shields.io/github/stars/ApolloAuto/apollo?style=social&label=Stars&color=white)](https://github.com/ApolloAuto/apollo/stargazers) | **[Apollo](https://github.com/ApolloAuto/apollo)** | Baidu's production-grade open autonomous driving platform with multi-sensor perception fusion, calibration tools, and HD map localization. | C++ / Python | Apache-2.0 |
 | [![autowarefoundation/autoware stars](https://img.shields.io/github/stars/autowarefoundation/autoware?style=social&label=Stars&color=white)](https://github.com/autowarefoundation/autoware/stargazers) | **[Autoware](https://github.com/autowarefoundation/autoware)** | Leading ROS 2 open-source autonomous driving stack featuring LiDAR-camera-radar perception fusion, NDT localization, and 3D object tracking. | C++ / Python | Apache-2.0 |
@@ -75,7 +75,7 @@ The **multi-sensor data fusion market** is estimated at **$8.2B–$12B globally 
 
 ### Additional Strong Open-Source Options 🔧
 
-| Stars | Project | Description |
+| GitHub_Stars | Project | Description |
 |-------|---------|-------------|
 | [![TurtleZhong/LVIO-SAM stars](https://img.shields.io/github/stars/TurtleZhong/LVIO-SAM?style=social&label=Stars&color=white)](https://github.com/TurtleZhong/LVIO-SAM/stargazers) | **[LVIO-SAM](https://github.com/TurtleZhong/LVIO-SAM)** | Smoothing-and-mapping odometry fusing LiDAR, stereo cameras, and IMU. |
 | [![CDonosoK/ros2_camera_lidar_fusion stars](https://img.shields.io/github/stars/CDonosoK/ros2_camera_lidar_fusion?style=social&label=Stars&color=white)](https://github.com/CDonosoK/ros2_camera_lidar_fusion/stargazers) | **[ros2_camera_lidar_fusion](https://github.com/CDonosoK/ros2_camera_lidar_fusion)** | Dockerized ROS 2 intrinsic/extrinsic camera-LiDAR projection and fusion. |
