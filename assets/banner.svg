@@ -1,0 +1,241 @@
+<svg width="1200" height="300" viewBox="0 0 1200 300" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <!-- Gradients -->
+    <linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0d1117"/>
+      <stop offset="50%" style="stop-color:#161b22"/>
+      <stop offset="100%" style="stop-color:#0d1117"/>
+    </linearGradient>
+    
+    <linearGradient id="titleGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#58a6ff"/>
+      <stop offset="50%" style="stop-color:#a371f7"/>
+      <stop offset="100%" style="stop-color:#f78166"/>
+    </linearGradient>
+    
+    <linearGradient id="subtitleGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#8b949e"/>
+      <stop offset="100%" style="stop-color:#6e7681"/>
+    </linearGradient>
+    
+    <!-- Animated gradient for flowing particles -->
+    <radialGradient id="particleGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:#58a6ff;stop-opacity:0.8"/>
+      <stop offset="100%" style="stop-color:#58a6ff;stop-opacity:0"/>
+    </radialGradient>
+    
+    <radialGradient id="particleGlow2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:#a371f7;stop-opacity:0.8"/>
+      <stop offset="100%" style="stop-color:#a371f7;stop-opacity:0"/>
+    </radialGradient>
+    
+    <radialGradient id="particleGlow3" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:#f78166;stop-opacity:0.8"/>
+      <stop offset="100%" style="stop-color:#f78166;stop-opacity:0"/>
+    </radialGradient>
+    
+    <!-- Grid pattern -->
+    <pattern id="gridPattern" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#21262d" stroke-width="0.5"/>
+    </pattern>
+    
+    <!-- Animation keyframes for floating particles -->
+    <style type="text/css"><![CDATA[
+      @keyframes floatUp {
+        0% { transform: translateY(0) scale(0); opacity: 0; }
+        10% { opacity: 0.6; }
+        50% { opacity: 0.4; }
+        90% { opacity: 0.2; }
+        100% { transform: translateY(-320px) scale(1); opacity: 0; }
+      }
+      
+      @keyframes pulse {
+        0%, 100% { opacity: 0.3; }
+        50% { opacity: 0.6; }
+      }
+      
+      @keyframes rotate {
+        0% { transform: rotate(0deg); }
+        100% { transform: rotate(360deg); }
+      }
+      
+      @keyframes shimmer {
+        0% { transform: translateX(-100%); }
+        100% { transform: translateX(100%); }
+      }
+      
+      .particle { animation: floatUp linear infinite; }
+      .pulse-ring { animation: pulse 3s ease-in-out infinite; }
+      .rotating-hex { animation: rotate 20s linear infinite; transform-origin: center; }
+      .shimmer-overlay { animation: shimmer 3s linear infinite; }
+    ]]></style>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="1200" height="300" fill="url(#bgGradient)"/>
+  <rect width="1200" height="300" fill="url(#gridPattern)"/>
+  
+  <!-- Animated floating particles (sensor data points) -->
+  <g id="particles">
+    <!-- Blue particles (LiDAR) -->
+    <circle class="particle" cx="100" cy="300" r="3" fill="url(#particleGlow)" style="animation-duration: 8s; animation-delay: 0s;">
+      <animate attributeName="cy" from="300" to="-20" dur="8s" repeatCount="indefinite" begin="0s"/>
+      <animate attributeName="opacity" from="0" to="0.6" dur="0.8s" repeatCount="indefinite" begin="0s"/>
+      <animate attributeName="opacity" from="0.6" to="0" dur="7.2s" repeatCount="indefinite" begin="0.8s"/>
+    </circle>
+    <circle class="particle" cx="250" cy="300" r="2.5" fill="url(#particleGlow)" style="animation-duration: 10s; animation-delay: 1s;">
+      <animate attributeName="cy" from="300" to="-20" dur="10s" repeatCount="indefinite" begin="1s"/>
+    </circle>
+    <circle class="particle" cx="400" cy="300" r="3" fill="url(#particleGlow)" style="animation-duration: 7s; animation-delay: 2s;">
+      <animate attributeName="cy" from="300" to="-20" dur="7s" repeatCount="indefinite" begin="2s"/>
+    </circle>
+    <circle class="particle" cx="550" cy="300" r="2" fill="url(#particleGlow)" style="animation-duration: 9s; animation-delay: 0.5s;">
+      <animate attributeName="cy" from="300" to="-20" dur="9s" repeatCount="indefinite" begin="0.5s"/>
+    </circle>
+    <circle class="particle" cx="700" cy="300" r="3" fill="url(#particleGlow)" style="animation-duration: 8s; animation-delay: 3s;">
+      <animate attributeName="cy" from="300" to="-20" dur="8s" repeatCount="indefinite" begin="3s"/>
+    </circle>
+    <circle class="particle" cx="850" cy="300" r="2.5" fill="url(#particleGlow)" style="animation-duration: 11s; animation-delay: 1.5s;">
+      <animate attributeName="cy" from="300" to="-20" dur="11s" repeatCount="indefinite" begin="1.5s"/>
+    </circle>
+    <circle class="particle" cx="1000" cy="300" r="3" fill="url(#particleGlow)" style="animation-duration: 7.5s; animation-delay: 2.5s;">
+      <animate attributeName="cy" from="300" to="-20" dur="7.5s" repeatCount="indefinite" begin="2.5s"/>
+    </circle>
+    <circle class="particle" cx="1150" cy="300" r="2" fill="url(#particleGlow)" style="animation-duration: 9.5s; animation-delay: 0.8s;">
+      <animate attributeName="cy" from="300" to="-20" dur="9.5s" repeatCount="indefinite" begin="0.8s"/>
+    </circle>
+    
+    <!-- Purple particles (Camera) -->
+    <circle class="particle" cx="180" cy="300" r="2.5" fill="url(#particleGlow2)" style="animation-duration: 8.5s; animation-delay: 0.3s;">
+      <animate attributeName="cy" from="300" to="-20" dur="8.5s" repeatCount="indefinite" begin="0.3s"/>
+    </circle>
+    <circle class="particle" cx="330" cy="300" r="3" fill="url(#particleGlow2)" style="animation-duration: 9.5s; animation-delay: 1.8s;">
+      <animate attributeName="cy" from="300" to="-20" dur="9.5s" repeatCount="indefinite" begin="1.8s"/>
+    </circle>
+    <circle class="particle" cx="480" cy="300" r="2" fill="url(#particleGlow2)" style="animation-duration: 7.5s; animation-delay: 2.8s;">
+      <animate attributeName="cy" from="300" to="-20" dur="7.5s" repeatCount="indefinite" begin="2.8s"/>
+    </circle>
+    <circle class="particle" cx="630" cy="300" r="3" fill="url(#particleGlow2)" style="animation-duration: 8.8s; animation-delay: 0.6s;">
+      <animate attributeName="cy" from="300" to="-20" dur="8.8s" repeatCount="indefinite" begin="0.6s"/>
+    </circle>
+    <circle class="particle" cx="780" cy="300" r="2.5" fill="url(#particleGlow2)" style="animation-duration: 10.5s; animation-delay: 2.2s;">
+      <animate attributeName="cy" from="300" to="-20" dur="10.5s" repeatCount="indefinite" begin="2.2s"/>
+    </circle>
+    <circle class="particle" cx="930" cy="300" r="2" fill="url(#particleGlow2)" style="animation-duration: 9s; animation-delay: 3.5s;">
+      <animate attributeName="cy" from="300" to="-20" dur="9s" repeatCount="indefinite" begin="3.5s"/>
+    </circle>
+    <circle class="particle" cx="1080" cy="300" r="3" fill="url(#particleGlow2)" style="animation-duration: 8.2s; animation-delay: 1.2s;">
+      <animate attributeName="cy" from="300" to="-20" dur="8.2s" repeatCount="indefinite" begin="1.2s"/>
+    </circle>
+    
+    <!-- Orange particles (Radar/IMU) -->
+    <circle class="particle" cx="140" cy="300" r="2" fill="url(#particleGlow3)" style="animation-duration: 9s; animation-delay: 0.2s;">
+      <animate attributeName="cy" from="300" to="-20" dur="9s" repeatCount="indefinite" begin="0.2s"/>
+    </circle>
+    <circle class="particle" cx="290" cy="300" r="3" fill="url(#particleGlow3)" style="animation-duration: 8.8s; animation-delay: 1.4s;">
+      <animate attributeName="cy" from="300" to="-20" dur="8.8s" repeatCount="indefinite" begin="1.4s"/>
+    </circle>
+    <circle class="particle" cx="440" cy="300" r="2.5" fill="url(#particleGlow3)" style="animation-duration: 7.8s; animation-delay: 2.4s;">
+      <animate attributeName="cy" from="300" to="-20" dur="7.8s" repeatCount="indefinite" begin="2.4s"/>
+    </circle>
+    <circle class="particle" cx="590" cy="300" r="3" fill="url(#particleGlow3)" style="animation-duration: 9.2s; animation-delay: 0.4s;">
+      <animate attributeName="cy" from="300" to="-20" dur="9.2s" repeatCount="indefinite" begin="0.4s"/>
+    </circle>
+    <circle class="particle" cx="740" cy="300" r="2" fill="url(#particleGlow3)" style="animation-duration: 8.5s; animation-delay: 2s;">
+      <animate attributeName="cy" from="300" to="-20" dur="8.5s" repeatCount="indefinite" begin="2s"/>
+    </circle>
+    <circle class="particle" cx="890" cy="300" r="3" fill="url(#particleGlow3)" style="animation-duration: 10s; animation-delay: 3s;">
+      <animate attributeName="cy" from="300" to="-20" dur="10s" repeatCount="indefinite" begin="3s"/>
+    </circle>
+    <circle class="particle" cx="1040" cy="300" r="2.5" fill="url(#particleGlow3)" style="animation-duration: 7.2s; animation-delay: 1.6s;">
+      <animate attributeName="cy" from="300" to="-20" dur="7.2s" repeatCount="indefinite" begin="1.6s"/>
+    </circle>
+    <circle class="particle" cx="1190" cy="300" r="2" fill="url(#particleGlow3)" style="animation-duration: 9.8s; animation-delay: 0.9s;">
+      <animate attributeName="cy" from="300" to="-20" dur="9.8s" repeatCount="indefinite" begin="0.9s"/>
+    </circle>
+  </g>
+  
+  <!-- Rotating hexagon nodes (fusion concept) -->
+  <g class="rotating-hex" style="opacity: 0.15;">
+    <polygon points="600,150 620,158.66 620,175.34 600,184 580,175.34 580,158.66" fill="none" stroke="#58a6ff" stroke-width="1.5"/>
+    <polygon points="600,150 615,156.5 615,168.5 600,175 585,168.5 585,156.5" fill="none" stroke="#a371f7" stroke-width="1"/>
+  </g>
+  
+  <g class="rotating-hex" style="opacity: 0.1; animation-duration: 25s; animation-direction: reverse;">
+    <polygon points="200,200 225,212.5 225,237.5 200,250 175,237.5 175,212.5" fill="none" stroke="#f78166" stroke-width="1"/>
+  </g>
+  
+  <g class="rotating-hex" style="opacity: 0.1; animation-duration: 18s;">
+    <polygon points="1000,100 1020,108.66 1020,125.34 1000,134 980,125.34 980,108.66" fill="none" stroke="#58a6ff" stroke-width="1"/>
+  </g>
+  
+  <!-- Connecting lines between particles (sensor fusion network) -->
+  <g id="network" stroke="#30363d" stroke-width="0.5" opacity="0.3">
+    <line x1="200" y1="50" x2="350" y2="80"/>
+    <line x1="350" y1="80" x2="500" y2="60"/>
+    <line x1="500" y1="60" x2="650" y2="90"/>
+    <line x1="650" y1="90" x2="800" y2="70"/>
+    <line x1="800" y1="70" x2="950" y2="100"/>
+    <line x1="200" y1="200" x2="380" y2="180"/>
+    <line x1="380" y1="180" x2="550" y2="210"/>
+    <line x1="550" y1="210" x2="720" y2="190"/>
+    <line x1="720" y1="190" x2="890" y2="220"/>
+  </g>
+  
+  <!-- Pulsing rings (sensor coverage) -->
+  <circle class="pulse-ring" cx="200" cy="100" r="30" fill="none" stroke="#58a6ff" stroke-width="1" style="animation-delay: 0s; opacity: 0.2;">
+    <animate attributeName="r" from="20" to="50" dur="3s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" from="0.3" to="0" dur="3s" repeatCount="indefinite"/>
+  </circle>
+  <circle class="pulse-ring" cx="600" cy="180" r="40" fill="none" stroke="#a371f7" stroke-width="1" style="animation-delay: 1s; opacity: 0.15;">
+    <animate attributeName="r" from="25" to="60" dur="3.5s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" from="0.25" to="0" dur="3.5s" repeatCount="indefinite"/>
+  </circle>
+  <circle class="pulse-ring" cx="1000" cy="80" r="25" fill="none" stroke="#f78166" stroke-width="1" style="animation-delay: 2s; opacity: 0.2;">
+    <animate attributeName="r" from="15" to="45" dur="2.8s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" from="0.3" to="0" dur="2.8s" repeatCount="indefinite"/>
+  </circle>
+  
+  <!-- Shimmer overlay on title -->
+  <rect x="0" y="0" width="1200" height="300" fill="url(#titleGradient)" style="mix-blend-mode: screen; opacity: 0.03;">
+    <animate attributeName="x" from="-1200" to="1200" dur="4s" repeatCount="indefinite"/>
+  </rect>
+  
+  <!-- Title -->
+  <text x="600" y="115" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="48" font-weight="800" fill="url(#titleGradient)" letter-spacing="-0.5px">
+    Awesome Multi-Sensor Data Fusion
+  </text>
+  
+  <!-- Subtitle -->
+  <text x="600" y="165" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="400" fill="url(#subtitleGradient)" letter-spacing="0.5px">
+    LiDAR • Camera • Radar • IMU • GNSS/RTK Fusion Ecosystem
+  </text>
+  
+  <!-- Badge row -->
+  <g transform="translate(600, 210)">
+    <rect x="-220" y="0" width="130" height="28" rx="14" fill="#21262d" stroke="#30363d" stroke-width="1"/>
+    <text x="-155" y="19" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="12" font-weight="600" fill="#58a6ff">📡 Sensor Fusion</text>
+    
+    <rect x="-80" y="0" width="110" height="28" rx="14" fill="#21262d" stroke="#30363d" stroke-width="1"/>
+    <text x="-25" y="19" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="12" font-weight="600" fill="#a371f7">🗺️ SLAM</text>
+    
+    <rect x="40" y="0" width="140" height="28" rx="14" fill="#21262d" stroke="#30363d" stroke-width="1"/>
+    <text x="110" y="19" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="12" font-weight="600" fill="#f78166">🚗 Autonomous Driving</text>
+    
+    <rect x="190" y="0" width="120" height="28" rx="14" fill="#21262d" stroke="#30363d" stroke-width="1"/>
+    <text x="250" y="19" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="12" font-weight="600" fill="#3fb950">🤖 Robotics</text>
+  </g>
+  
+  <!-- Bottom accent line -->
+  <line x1="300" y1="260" x2="900" y2="260" stroke="url(#titleGradient)" stroke-width="2" stroke-linecap="round" opacity="0.5"/>
+  
+  <!-- Sensor icons (small, decorative) -->
+  <g font-size="20" opacity="0.4">
+    <text x="100" y="290" text-anchor="middle">📡</text>
+    <text x="200" y="290" text-anchor="middle">📷</text>
+    <text x="300" y="290" text-anchor="middle">📡</text>
+    <text x="900" y="290" text-anchor="middle">📷</text>
+    <text x="1000" y="290" text-anchor="middle">📡</text>
+    <text x="1100" y="290" text-anchor="middle">🧭</text>
+  </g>
+</svg>
